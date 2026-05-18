@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es-419">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONE AI FOR TECH: Rutas de Aprendizaje en Tecnología</title>
+    <meta name="description"
+        content="Descubre las formaciones de nuestro programa educativo gratuito. Elige la ruta ideal según tu perfil profesional en tecnología y prepárate para el mercado.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">ONE AI FOR TECH</span>
+            <h1>Potencia tu carrera en <span>Tecnología</span></h1>
+            <p>Descubre nuestras 5 formaciones especializadas. No son obligatorias: aprende a tu propio ritmo y elige el
+                camino que mejor se adapte a tu perfil, ya sea en Back-end, Ciencia de Datos o Front-end. El único
+                requisito es tu dedicación para el desafío final.</p>
+            <a href="#ruta-ideal" class="btn btn-primary">Encuentra tu Ruta Ideal</a>
+        </div>
+        <div class="hero-bg">
+            <div class="glow-orb orb-1"></div>
+            <div class="glow-orb orb-2"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="formaciones" class="section">
+            <div class="container">
+                <h2 class="section-title">Las 5 Formaciones</h2>
+                <p class="section-subtitle">Una formación es un conjunto de cursos diseñados para llevarte al siguiente
+                    nivel. Conoce cada una de ellas y arma tu propio camino:</p>
+
+                <div class="formations-grid">
+                    <!-- Cards are populated dynamically by script.js -->
+                </div>
+            </div>
+        </section>
+
+        <section id="ruta-ideal" class="section section-darker">
+            <div class="container">
+                <h2 class="section-title">Encuentra tu Ruta Ideal</h2>
+                <p class="section-subtitle">¿No estás seguro de por dónde empezar? Selecciona tu perfil y te sugeriremos
+                    la secuencia de formaciones y cursos más adecuada para ti.</p>
+
+                <div class="profile-selector">
+                    <button class="profile-btn active" data-profile="principiante">Principiante / Transición</button>
+                    <button class="profile-btn" data-profile="backend">Back-end</button>
+                    <button class="profile-btn" data-profile="datos">Ciencia de Datos</button>
+                    <button class="profile-btn" data-profile="frontend">Front-end / Full-stack</button>
+                </div>
+
+                <div class="path-container">
+                    <div class="path-timeline" id="path-timeline">
+                        <!-- Path dynamically injected here by script.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="challenge" class="section challenge-section">
+            <div class="container challenge-container">
+                <div class="challenge-content">
+                    <div class="challenge-icon">🚀</div>
+                    <h2>El Challenge</h2>
+                    <p class="challenge-highlight">El único contenido obligatorio del programa.</p>
+                    <p>Un proyecto final que deberás desarrollar de forma individual para poner en práctica todo el
+                        conocimiento adquirido en las formaciones y demostrar tus habilidades al mercado tech.</p>
+                    <div class="challenge-placeholder">
+                        <span class="pulse-dot"></span>
+                        <p><strong>Espacio Reservado:</strong> Próximamente se publicarán aquí las instrucciones
+                            detalladas, los requisitos técnicos y los plazos de entrega del Challenge.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ONE AI FOR TECH. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
